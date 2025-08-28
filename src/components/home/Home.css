@@ -1,0 +1,366 @@
+
+/* page-1 */
+
+.one {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    /* border: solid black; */
+    width: 100vw;
+    height: 720px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(65, 163, 201,0.7);
+}
+
+.im1{
+    position: absolute;
+    width: 40%;
+    height: 70%;
+    right: 5%;
+    /* border: solid black; */
+    border-radius: 20px;
+    background-color: rgba(225,225,225, 0.7);
+}
+
+.img1{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    right: 0.2%;
+}
+
+.img2{
+    position: absolute;
+    width: 60%;
+    height: 60%;
+    bottom: 2%;
+    /* border: solid black; */
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+
+
+.img3{
+    position: absolute;
+    width: 40%;
+    height: 70%;
+    right: 5%;
+    /* border: solid black; */
+}
+
+.im4{
+    position: absolute;
+    width: 40%;
+    height: 70%;
+    left: 5%;
+    /* border: solid black; */
+    border-radius: 20px;
+    background-color: rgba(0,0,0, 0.7);
+}
+
+.img4{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    right: 0.2%;
+}
+
+/* flare */
+.flare {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    /* border: solid black; */
+    width: 50%;
+    height: 100%;
+    top: 20px;
+    left: 100px;
+    font-size: 75px;
+    color: white;
+}
+
+.ff {
+    border-left: 5px solid black;
+    width: 120px;
+    height: 60px;
+    font-style: bold;
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px;
+    gap: 0;
+}
+/* Experience excellence with us. */
+.f{ 
+    position: absolute;
+    /* border: solid black; */
+    width: 30%;
+    height: 50%;
+    left: 120px;
+    font-size: 80px;
+    line-height: 1;
+    font-weight: 700;
+}
+/* Buy or provide services as you please.. */
+.w{ 
+    position: absolute;
+    display: flex;
+    /* border: solid black; */
+    left: 120px;
+    font-size: 40px;
+    line-height: 1;
+    bottom: 100px;
+    width: 40%;
+}
+
+.le{
+    position: absolute;
+    left: 22rem;
+    bottom: 10px;
+    border-radius: 50px;
+    width: 10%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+}
+
+.le:hover{
+    background-color: white;
+    color: black;
+    border-color: transparent;
+    font-weight: 200;
+}
+
+/* page-2 */
+
+.two{
+    position: relative;
+    /* border: solid black; */
+    width: 100vw;
+    height: 730px;
+    margin-left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: aliceblue;
+}
+
+.intro{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    /* right: 80px; */
+    top: 10px;
+    justify-content: center;
+    /* border: solid black; */
+    font-size: 40px;
+    font-weight: 700;
+    width: 60%;
+    height: 50%;
+    color: black;
+}
+
+/* page-3 */
+
+.third{
+    position: relative;
+    /* border: solid black; */
+    width: 100vw;
+    height: 730px;
+    margin-left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(75, 83, 102,0.7);
+}
+
+.service{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    /* border: solid black; */
+    top: 3%;
+    font-size: 60px;
+    font-weight: 700;
+    left: 4%;
+    color: rgb(15, 29, 34);
+}
+
+.bod{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+    font-weight: 500;
+    width: 60%;
+    top: 15%;
+    left: 4%;
+    text-align: left;
+}
+
+.boxes{
+    /* border: solid black; */
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    top: 45%;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    border: transparent;
+    width: 25%;
+    margin: 15px;
+    border-radius: 20px;
+    height: 340px;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background: rgb(109, 119, 145);
+}
+
+.a1,.a2,.a3{
+    font-size: 40px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    top: 40%;
+    color: rgb(15, 29, 34);
+}
+
+.a11,.a22,.a33{
+    font-size: 25px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    top: 45%;
+}
+
+/* fourth */
+
+.fourth{
+    position: relative;
+    /* border: solid white; */
+    width: 100vw;
+    height: 730px;
+    margin-left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(161, 231, 211);
+}
+
+.cont{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 70%;
+    left: 4%;
+    /* border: solid aliceblue; */
+    border-radius: 25px;
+    background-color: aliceblue;
+}
+
+.heading{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-size: 50px;
+    font-weight: 700;
+    top: 25%;
+    color: black;
+}
+
+.bod1{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+    top: 30%;
+    font-weight: 500;
+    color: black;
+    width: 90%;
+    justify-content: center;
+    /* border: solid black; */
+    left: 5%;
+}
+
+/* fifth */
+
+.fifth{
+    position: relative;
+    border: solid black;
+    width: 100vw;
+    height: 730px;
+    margin-left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(1, 1, 1,0.7);
+}
+
+.con{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    height: 70%;
+    /* border: solid black; */
+    right: 15%;
+}
+
+/* contact us */
+.conus{
+    font-size: 60px;
+    position: relative;
+    top: 2%;
+    font-weight: 800;
+}
+
+.con1{
+    position: relative;
+    top: 7%;
+    /* border: solid black; */
+    height: 100vh;
+}
+/* for headings */
+.hed{
+    font-size: 40px;
+    font-weight: 500;
+    color: rgb(65, 163, 201);
+}
+
+.p{
+    position: relative;
+    top: 7%;
+}
+
+.em{
+    position: relative;
+    top: 19%;
+}
+
+.s{
+    position: relative;
+    top: 26%;
+}
+
+.p1{
+    position: relative;
+    top: 9%;
+}
+
+.e1{
+    position: relative;
+    top: 21%;
+}
+
+.s1{
+    position: relative;
+    top: 28%;
+}

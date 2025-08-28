@@ -1,0 +1,294 @@
+body {
+    width: 100%;
+    height: 100%;
+    background: #9383C5 #56E3FA;
+}
+
+.c {
+    position: relative;
+    display: flex;
+    margin: auto;
+    margin-top: 120px;
+    width: 70vw;
+    height: 70vh;
+    border: none;
+    text-align: center;
+    /* padding: 30px; */
+    border-radius: 30px;
+    background-color: rgba(198, 224, 231, 0.6);
+    /* 0.6 = 60% opacity */
+    backdrop-filter: blur(6px);
+    /* Optional: adds a glassy blur effect */
+
+}
+
+.container {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    /* padding: 30px; */
+    border-radius: 30px;
+    background-color: rgba(102, 165, 173, 0.6);
+    backdrop-filter: blur(6px);
+
+
+}
+
+.a {
+    animation: logiin 2s ease-in-out forwards;
+}
+
+@keyframes logiin {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.aa {
+    animation: logiin 2s ease-in-out reverse;
+}
+
+@keyframes logiin {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+
+
+.link {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+.l {
+    animation: lnk 2s ease-in-out normal forwards;
+}
+
+@keyframes lnk {
+    0% {
+        transform: translateX();
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    85% {
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(500px);
+        opacity: 1;
+    }
+}
+
+.ll {
+    animation: lnk 2s ease-in-out reverse;
+}
+
+@keyframes lnk {
+    0% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+
+    15% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(540px);
+        opacity: 1;
+    }
+}
+
+.title {
+    font-size: 70px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.inputs {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.input {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* width: 160px; */
+    height: 60px;
+    /* border-radius: 50px; */
+}
+
+.input input {
+    width: 210px;
+    height: 30px;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+
+.b {
+    animation: fields 2s ease-in-out forwards;
+}
+
+@keyframes fields {
+    0% {
+        transform: translateX();
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(800px);
+        opacity: 0;
+    }
+}
+
+.bb {
+    animation: fields 2s ease-in-out forwards;
+}
+
+@keyframes fields {
+    0% {
+        transform: translateX(-100);
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+.input img {
+    width: 25px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+button {
+    /* display: flex;
+    flex-direction: column; */
+    border-radius: 30px;
+    width: 120px;
+    text-align: center;
+    height: 50px;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.e {
+    animation: buttt 2s ease-in-out normal forwards;
+}
+
+@keyframes buttt {
+    0% {
+        transform: translateX();
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(800px);
+        opacity: 0;
+    }
+}
+
+.ee {
+    animation: buttt 2s ease-in-out reverse forwards;
+}
+
+@keyframes buttt {
+    0% {
+        transform: translateX(-100);
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
+
+.message {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: transparent;
+    background: rgb(64, 114, 114);
+    border-radius: 30px;
+    width: 200px;
+    height: 50px;
+    color: black;
+    top: 30px;
+    font-size: 20px;
+}
+
+.mm {
+    animation: msg 5s ease-in-out forwards normal;
+}
+
+@keyframes msg {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        background: transparent;
+    }
+}

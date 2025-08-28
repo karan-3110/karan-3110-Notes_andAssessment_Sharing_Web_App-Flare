@@ -1,0 +1,158 @@
+.alll{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border: solid black;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+    height: 70%;
+    background: rgb(79, 97, 138,0.7);
+    backdrop-filter: blur(4px);
+}
+
+.dropmenu{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    border: transparent;
+    top: 10%;
+    width: 50%;
+    left: 10%;
+    border-radius: 20px;
+}
+
+.menu{
+    position: relative;
+    display: flex;
+    /* border: solid black; */
+    top: 0;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.menu:hover{
+    border: transparent;
+}
+
+
+.options{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    width: 100%;
+    height: 140px;
+    /* border: solid black; */
+}
+
+.op{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 90%;
+    height: 40px;
+    margin: 0%;
+    border: solid black;
+    border-radius: 20px;
+    left: 4%;
+    top: 0;
+}
+
+.o{
+    position: absolute;
+    top: 1px;
+}
+
+.oo{
+    animation: scrol 1s ease-in-out forwards;
+}
+
+@keyframes scrol {
+    0%{transform: translateY(0px);opacity: 0;}
+    50%{opacity: 0;}
+    100%{transform: translateY(55px);background: rgb(59, 74, 110);}
+}
+
+.t{
+    position: absolute;
+    top: 1px;
+}
+
+.tt{
+    animation: scroll 1s ease-in-out forwards;
+}
+
+@keyframes scroll {
+    0%{transform: translateY(0px);opacity: 0;}
+    50%{opacity: 0;}
+    100%{transform: translateY(98px);background: rgb(59, 74, 110);;}
+}
+
+.inf{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    /* border: solid black; */
+    width: 90%;
+    height: 70%;
+    top: 10%;
+    align-items: center;
+}
+
+.det{
+    position: absolute;
+    left: 10px;
+    font-size: 20px;
+}
+
+.ib{
+    position: absolute;
+    width: 95%;
+    height: 30%;
+    top: 5.5%;
+    border-radius: 10px;
+    text-align: justify;
+}
+
+.pay{
+    position: absolute;
+    top: 40%;
+    left: 10px;
+}
+
+.pe{
+    border-radius: 10px;
+}
+
+.sub{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    top: 70%;
+}
+
+.file{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 50%;
+    left: 10px;
+    border-radius: 10px;
+    background: black;
+}

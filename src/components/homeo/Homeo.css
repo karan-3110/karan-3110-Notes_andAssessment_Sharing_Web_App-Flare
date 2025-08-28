@@ -1,0 +1,118 @@
+/* Homeo.css */
+
+body{
+    overflow-y: auto;
+    background-image: url('assetts/Firefly_i want an animated image of nature  symbolising calmness not realistic cartoon style. 116056.jpg'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.allo {
+    height: 100vh;
+    overflow-y: auto; /* enable vertical scroll only on this container */
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+
+
+
+.title{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    /* border: solid white; */
+    top: 1%;
+    font-size: 100px;
+    color: black;
+}
+
+.searchbar{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 25%;
+    width: 40%;
+    border-radius: 40px;
+    font-size: 20px;
+}
+
+.posttss{
+    position: relative;
+    border: solid black;
+    border-radius: 20%;
+    box-sizing: border-box;
+    padding-right: 5px;
+    padding-left: 5px;
+    width: 60%;
+    margin-top: 40vh;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: auto;
+    background-color: rgba(255, 255, 255, 0.7); 
+    backdrop-filter: blur(4px);
+}
+
+.posttss::-webkit-scrollbar {
+    width: 8px;
+}
+
+.posttss::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 20px;
+}
+
+.posttss::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0);
+    border-radius: 20px;
+    border: 2px solid transparent; /* Padding effect */
+    background-clip: content-box;
+}
+
+
+.post-item{
+    position: relative;
+    color: black;
+    border-bottom: solid black;
+    width: 100%;
+}
+
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.close-btn {
+    margin-top: 10px;
+    padding: 6px 12px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
